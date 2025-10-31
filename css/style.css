@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --primary-color: #000000;
+    --secondary-color: #ffffff;
+    --font-family: "Epilogue", sans-serif;
+}
+
+body {
+    background-color: var(--secondary-color);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 30px;
+    border-bottom: 1px solid transparent;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    align-items: center;
+    padding: 40px 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--primary-color);
+    border-bottom: 2px solid transparent;
+    font-family: "Saira", sans-serif;
+    font-weight: 400;
+}
+
+nav a:hover {
+    color: balck;
+    font-weight: 600;
+    border-bottom: 2px solid var(--primary-color);
+}
+
+h1 {
+    font-size: 68px;
+}
+
+.heading {
+    --font-family: "Epilogue", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    color: var(--primary-color);
+}
+
+.entry {
+    --font-family: "Epilogue", sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    color: var(--primary-color);
+    margin-top: 20px;
+}
+
+.home-text {
+    display: block;
+    flex-wrap: wrap;
+    justify-content: left;
+    align-items: left;
+    padding: 10px;
+    max-width: 50%;
+    margin: 10px 0 0 24px;
+}
+
+.image {
+    max-width: 50%;
+}
+
+.home {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    max-width: 100%;
+    margin: 0 auto
+}
+
+button {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: solid 2px transparent;
+    padding: 16px 24px;
+    font-family: "Epilogue", sans-serif;
+    font-size: 16px;
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+button:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    border: solid 2px var(--primary-color);
+}
+
+.icons {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px;
+    padding: 40px 0;
+}
